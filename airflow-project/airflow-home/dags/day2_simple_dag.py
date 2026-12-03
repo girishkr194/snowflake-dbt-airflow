@@ -14,9 +14,9 @@ with DAG(
     default_args=default_args,
     description='Day 2 — simple 3-task pipeline with scheduling',
     schedule='@daily',
-    start_date=datetime(2024, 1, 1),
+    start_date=datetime(2026, 1, 1),
     catchup=False,
-    tags=['day2'],
+    tags=['day2', 'basic'],
 ) as dag:
 
     def extract():
